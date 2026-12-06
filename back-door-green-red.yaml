@@ -1,234 +1,76 @@
 metadata:
   name: Back door green and red
-  description: Every 10 minutes from 7 AM to midnight, the back door light glows olive green (olive drab at 45%) for 5 minutes, fades to black over 5 seconds, glows red for about 5 minutes, then fades to black again. Turn off after January 3.
+  description: Every 30 minutes from 7 AM to midnight, the back door light runs the green/red cycle three times in a row (olive drab at 45% for 5 minutes, fade, red for about 5 minutes, fade), so it changes about every 5 minutes all day. Turn off after January 3.
 automations:
-- starters:
+  starters:
   - type: time.schedule
     at: "07:00:00"
   - type: time.schedule
-    at: "07:10:00"
-  - type: time.schedule
-    at: "07:20:00"
-  - type: time.schedule
     at: "07:30:00"
-  - type: time.schedule
-    at: "07:40:00"
-  - type: time.schedule
-    at: "07:50:00"
   - type: time.schedule
     at: "08:00:00"
   - type: time.schedule
-    at: "08:10:00"
-  - type: time.schedule
-    at: "08:20:00"
-  - type: time.schedule
     at: "08:30:00"
-  - type: time.schedule
-    at: "08:40:00"
-  - type: time.schedule
-    at: "08:50:00"
   - type: time.schedule
     at: "09:00:00"
   - type: time.schedule
-    at: "09:10:00"
-  - type: time.schedule
-    at: "09:20:00"
-  - type: time.schedule
     at: "09:30:00"
-  - type: time.schedule
-    at: "09:40:00"
-  - type: time.schedule
-    at: "09:50:00"
   - type: time.schedule
     at: "10:00:00"
   - type: time.schedule
-    at: "10:10:00"
-  - type: time.schedule
-    at: "10:20:00"
-  - type: time.schedule
     at: "10:30:00"
-  - type: time.schedule
-    at: "10:40:00"
-  - type: time.schedule
-    at: "10:50:00"
   - type: time.schedule
     at: "11:00:00"
   - type: time.schedule
-    at: "11:10:00"
-  - type: time.schedule
-    at: "11:20:00"
-  - type: time.schedule
     at: "11:30:00"
-  - type: time.schedule
-    at: "11:40:00"
-  - type: time.schedule
-    at: "11:50:00"
   - type: time.schedule
     at: "12:00:00"
   - type: time.schedule
-    at: "12:10:00"
-  - type: time.schedule
-    at: "12:20:00"
-  - type: time.schedule
     at: "12:30:00"
-  - type: time.schedule
-    at: "12:40:00"
-  - type: time.schedule
-    at: "12:50:00"
-  actions:
-  - type: device.command.ColorAbsolute
-    devices: Back Door Light - Dining room
-    color:
-      name: olive drab
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 45
-  - type: device.command.OnOff
-    devices: Back Door Light - Dining room
-    on: true
-  - type: time.delay
-    for: 5min
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 36
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 27
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 18
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 9
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 2
-  - type: time.delay
-    for: 1sec
-  - type: device.command.OnOff
-    devices: Back Door Light - Dining room
-    on: false
-  - type: device.command.ColorAbsolute
-    devices: Back Door Light - Dining room
-    color:
-      name: red
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 100
-  - type: device.command.OnOff
-    devices: Back Door Light - Dining room
-    on: true
-  - type: time.delay
-    for: 285sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 80
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 60
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 40
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 20
-  - type: time.delay
-    for: 1sec
-  - type: device.command.BrightnessAbsolute
-    devices: Back Door Light - Dining room
-    brightness: 5
-  - type: time.delay
-    for: 1sec
-  - type: device.command.OnOff
-    devices: Back Door Light - Dining room
-    on: false
-- starters:
   - type: time.schedule
     at: "13:00:00"
   - type: time.schedule
-    at: "13:10:00"
-  - type: time.schedule
-    at: "13:20:00"
-  - type: time.schedule
     at: "13:30:00"
-  - type: time.schedule
-    at: "13:40:00"
-  - type: time.schedule
-    at: "13:50:00"
   - type: time.schedule
     at: "14:00:00"
   - type: time.schedule
-    at: "14:10:00"
-  - type: time.schedule
-    at: "14:20:00"
-  - type: time.schedule
     at: "14:30:00"
-  - type: time.schedule
-    at: "14:40:00"
-  - type: time.schedule
-    at: "14:50:00"
   - type: time.schedule
     at: "15:00:00"
   - type: time.schedule
-    at: "15:10:00"
-  - type: time.schedule
-    at: "15:20:00"
-  - type: time.schedule
     at: "15:30:00"
-  - type: time.schedule
-    at: "15:40:00"
-  - type: time.schedule
-    at: "15:50:00"
   - type: time.schedule
     at: "16:00:00"
   - type: time.schedule
-    at: "16:10:00"
-  - type: time.schedule
-    at: "16:20:00"
-  - type: time.schedule
     at: "16:30:00"
-  - type: time.schedule
-    at: "16:40:00"
-  - type: time.schedule
-    at: "16:50:00"
   - type: time.schedule
     at: "17:00:00"
   - type: time.schedule
-    at: "17:10:00"
-  - type: time.schedule
-    at: "17:20:00"
-  - type: time.schedule
     at: "17:30:00"
-  - type: time.schedule
-    at: "17:40:00"
-  - type: time.schedule
-    at: "17:50:00"
   - type: time.schedule
     at: "18:00:00"
   - type: time.schedule
-    at: "18:10:00"
-  - type: time.schedule
-    at: "18:20:00"
-  - type: time.schedule
     at: "18:30:00"
   - type: time.schedule
-    at: "18:40:00"
+    at: "19:00:00"
   - type: time.schedule
-    at: "18:50:00"
+    at: "19:30:00"
+  - type: time.schedule
+    at: "20:00:00"
+  - type: time.schedule
+    at: "20:30:00"
+  - type: time.schedule
+    at: "21:00:00"
+  - type: time.schedule
+    at: "21:30:00"
+  - type: time.schedule
+    at: "22:00:00"
+  - type: time.schedule
+    at: "22:30:00"
+  - type: time.schedule
+    at: "23:00:00"
+  - type: time.schedule
+    at: "23:30:00"
   actions:
   - type: device.command.ColorAbsolute
     devices: Back Door Light - Dining room
@@ -310,68 +152,86 @@ automations:
   - type: device.command.OnOff
     devices: Back Door Light - Dining room
     on: false
-- starters:
-  - type: time.schedule
-    at: "19:00:00"
-  - type: time.schedule
-    at: "19:10:00"
-  - type: time.schedule
-    at: "19:20:00"
-  - type: time.schedule
-    at: "19:30:00"
-  - type: time.schedule
-    at: "19:40:00"
-  - type: time.schedule
-    at: "19:50:00"
-  - type: time.schedule
-    at: "20:00:00"
-  - type: time.schedule
-    at: "20:10:00"
-  - type: time.schedule
-    at: "20:20:00"
-  - type: time.schedule
-    at: "20:30:00"
-  - type: time.schedule
-    at: "20:40:00"
-  - type: time.schedule
-    at: "20:50:00"
-  - type: time.schedule
-    at: "21:00:00"
-  - type: time.schedule
-    at: "21:10:00"
-  - type: time.schedule
-    at: "21:20:00"
-  - type: time.schedule
-    at: "21:30:00"
-  - type: time.schedule
-    at: "21:40:00"
-  - type: time.schedule
-    at: "21:50:00"
-  - type: time.schedule
-    at: "22:00:00"
-  - type: time.schedule
-    at: "22:10:00"
-  - type: time.schedule
-    at: "22:20:00"
-  - type: time.schedule
-    at: "22:30:00"
-  - type: time.schedule
-    at: "22:40:00"
-  - type: time.schedule
-    at: "22:50:00"
-  - type: time.schedule
-    at: "23:00:00"
-  - type: time.schedule
-    at: "23:10:00"
-  - type: time.schedule
-    at: "23:20:00"
-  - type: time.schedule
-    at: "23:30:00"
-  - type: time.schedule
-    at: "23:40:00"
-  - type: time.schedule
-    at: "23:50:00"
-  actions:
+  - type: device.command.ColorAbsolute
+    devices: Back Door Light - Dining room
+    color:
+      name: olive drab
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 45
+  - type: device.command.OnOff
+    devices: Back Door Light - Dining room
+    on: true
+  - type: time.delay
+    for: 5min
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 36
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 27
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 18
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 9
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 2
+  - type: time.delay
+    for: 1sec
+  - type: device.command.OnOff
+    devices: Back Door Light - Dining room
+    on: false
+  - type: device.command.ColorAbsolute
+    devices: Back Door Light - Dining room
+    color:
+      name: red
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 100
+  - type: device.command.OnOff
+    devices: Back Door Light - Dining room
+    on: true
+  - type: time.delay
+    for: 285sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 80
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 60
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 40
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 20
+  - type: time.delay
+    for: 1sec
+  - type: device.command.BrightnessAbsolute
+    devices: Back Door Light - Dining room
+    brightness: 5
+  - type: time.delay
+    for: 1sec
+  - type: device.command.OnOff
+    devices: Back Door Light - Dining room
+    on: false
   - type: device.command.ColorAbsolute
     devices: Back Door Light - Dining room
     color:
