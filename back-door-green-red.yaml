@@ -1,6 +1,6 @@
 metadata:
   name: Back door green and red
-  description: Every 10 minutes from 7 AM to midnight, the back door light glows dark green (forest green at 45%) for 5 minutes, fades to black over 5 seconds, glows red for about 5 minutes, then fades to black again. Turn off after January 3.
+  description: Every 10 minutes from 7 AM to midnight, the back door light glows olive green (olive drab at 45%) for 5 minutes, fades to black over 5 seconds, glows red for about 5 minutes, then fades to black again. Turn off after January 3.
 
 automations:
   starters:
@@ -212,7 +212,7 @@ automations:
     - type: device.command.ColorAbsolute
       devices: Back Door Light - Dining room
       color:
-        name: forest green
+        name: olive drab
     - type: device.command.BrightnessAbsolute
       devices: Back Door Light - Dining room
       brightness: 45
